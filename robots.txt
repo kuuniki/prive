@@ -1,0 +1,10 @@
+User-agent: *
+Disallow: /logs/
+Disallow: /data/
+Disallow: /private/
+Disallow: /admin/
+
+# We don't log user data or activities
+Sitemap: https://prive.example.com/sitemap.xml
+
+# Privacy-first approach - no tracking or logging
